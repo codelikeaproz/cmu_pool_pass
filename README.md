@@ -59,7 +59,7 @@ This project focuses only on frontend development. No backend functionality is i
 
 ## Project Preview
 
-<img width="2412" height="6792" alt="pool_pass" src="https://github.com/user-attachments/assets/85b31db0-00e5-4b9b-9d1e-c6b68ef077d6" />
+<img width="2412" height="100%" alt="pool_pass" src="https://github.com/user-attachments/assets/85b31db0-00e5-4b9b-9d1e-c6b68ef077d6" />
 
 ## What I Learned
 
