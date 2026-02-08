@@ -1,0 +1,200 @@
+/*
+  1. Use a more-intuitive box-sizing model.
+*/
+html,
+body {
+  scroll-behavior: smooth;
+}
+:root {
+  --green: #3b8457;
+  --yellow: #f3b73e;
+  --white: #dbd6cb;
+  --black: #171717;
+  --semi-black: #2c3439;
+  --ff-dm-sans: "DM Sans", sans-serif; /*  font-optical-sizing: auto; */
+  --ff-crimson-pro: "Crimson Pro", serif;
+  --ff-quicksand: "Quicksand", sans-serif;
+  --ff-monserrat: "Montserrat", sans-serif;
+  --ff-dm-dsplay: "DM Serif Display", serif;
+
+  --fw-reg-400: 400;
+  --fw-bold-700: 700;
+}
+
+/* Css reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/*
+    2. Remove default margin
+  */
+* {
+  margin: 0;
+}
+/*
+    Typographic tweaks!
+    3. Add accessible line-height
+    4. Improve text rendering
+  */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  background-color: #f5fffa;
+  /* background-color: var(--white); */
+}
+/*
+    5. Improve media defaults
+  */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+/*
+    6. Remove built-in form typography styles
+  */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+/*
+    7. Avoid text overflows
+  */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+/*
+    8. Create a root stacking context
+    for  using framework like reack for  overlays and other positioned elements that need
+  */
+/* #root, #__next {
+    isolation: isolate;
+  } */
+
+.wrapper {
+  max-width: 1224px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 2em;
+}
+
+header {
+  padding: 16px 12px;
+  background-color: var(--green);
+  border-bottom: 9px solid var(--yellow);
+  /* position: fixed;
+  z-index: 999;
+  width: 100%; */
+}
+
+nav .logo {
+  color: var(--yellow);
+  font-size: 2rem;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: var(--ff-dm-dsplay);
+  font-weight: var(--fw-bold-700);
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  list-style: none;
+  padding: 0 8px;
+}
+
+nav ul li > a {
+  text-decoration: none;
+  color: var(--white);
+  font-size: 1.125rem;
+  font-family: var(--ff-dm-sans);
+  font-weight: var(--fw-reg-400);
+}
+
+nav form button:last-of-type {
+  background-color: var(--yellow);
+  color: var(--black);
+  font-family: var(--ff-dm-dsplay);
+  font-weight: var(--fw-bold-700);
+}
+
+nav form button {
+  border: none;
+  padding: 8px 28px;
+  cursor: pointer;
+  font-size: 1.225rem;
+  border-radius: 48px;
+  font-weight: bold;
+}
+
+nav form button:first-of-type {
+  margin-right: 8px;
+  font-family: var(--ff-dm-dsplay);
+  font-weight: var(--fw-bold-700);
+}
+
+/* loaders */
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, var(--green), var(--yellow));
+  transition: opacity 1.75s, visibility 1.75s;
+}
+
+.loader--hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader::after {
+  content: "";
+  width: 75px;
+  height: 75px;
+  border: 15px solid #dddddd;
+  border-top-color: var(--green);
+  border-radius: 50%;
+  animation: loading 1.75s ease infinite;
+}
+
+@keyframes loading {
+  from {
+    transform: rotate(0turn);
+  }
+  to {
+    transform: rotate(1turn);
+  }
+}

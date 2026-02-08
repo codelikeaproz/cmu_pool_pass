@@ -1,0 +1,80 @@
+:root {
+  --green: #3b8457;
+  --yellow: #f3b73e;
+  --white: #dbd6cb;
+  --black: #171717;
+  --semi-black: #2c3439;
+
+
+  --ff-dm-dsplay: "DM Serif Display", serif;   /*  for title */
+  --ff-dm-sans: "DM Sans", sans-serif; /*   for paragraph  */
+
+
+
+  --ff-dm-sans: "DM Sans", sans-serif; /*  font-optical-sizing: auto; */
+  --ff-crimson-pro: "Crimson Pro", serif;
+  --ff-quicksand: "Quicksand", sans-serif;
+  --ff-monserrat: "Montserrat", sans-serif;
+
+  --fw-reg-400: 400;
+  --fw-bold-700: 700;
+}
+
+.container {
+  display: grid;
+  gap: 4em;
+  align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+main {
+  margin: 4rem 0;
+}
+.Hero h1 {
+  font-size: 3.5rem;
+  background: linear-gradient(to right, var(--green), var(--yellow));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-family: var(--ff-dm-dsplay);
+  font-weight: var(--fw-bold-700);
+}
+
+.img-container img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 7px;
+}
+
+.Hero p {
+  max-width: 500px;
+  font-size: 1.125rem;
+  margin: 1em 0;
+  font-family: var(--ff-dm-sans);
+  font-size: var(--fw-reg-400);
+}
+
+#hero-form {
+  font-family: var(--ff-dm-sans);
+}
+
+#hero-form input {
+  padding: 8px 13px;
+  background-color: transparent;
+  border: 1px solid #171717;
+  border-radius: 4px;
+}
+
+#hero-form button {
+  padding: 8px 13px;
+  background-color: var(--green);
+  border: none;
+  border-radius: 4px; 
+  color: #f9f9f9;
+  margin-left: 6px;
+}
+
+#hero-form input[type="checkbox"] {
+  height: 13px;
+}
